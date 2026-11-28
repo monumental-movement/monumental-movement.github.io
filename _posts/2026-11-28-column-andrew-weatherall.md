@@ -53,35 +53,6 @@ color: #fff;
 }
 </style>
 
----
-
----
-layout: post
-title: "Andrew Weatherall: The Art of Reconstructing Music"
-date: 2026-11-28 17:00:00 +0900
-lang: ja
-permalink: /andrew-weatherall-art-of-reconstructing-music/
-tags:
-  - Andrew Weatherall
-  - British Electronic Music
-  - 
-  - Primal Scream
-  - Screamadelica
-  - Sabres of Paradise
-  - Two Lone Swordsmen
-  - DJ Culture
-  - Music Production
-categories:
-  - Music History
-description: "。"
----
-
-## コラムテーマ
-
-DJ、プロデューサー、リミキサーとして英国の音楽文化を横断したアンドリュー・ウェザオール。既存の音楽を解体し、異なるジャンルや文化を再構築することで、新しいサウンドの可能性を切り開いた創造性と、その活動が残した音楽史的な影響を探る。
-
-
-
 
 ---
 

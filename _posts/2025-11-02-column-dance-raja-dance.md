@@ -171,3 +171,10 @@ Vijaya Anandの功績とは、**音楽を社会変動の“予兆”として鳴
 ---
 
 
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/u9DkROFixqw?si=ZdXbo52skjLIeImG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---

@@ -1058,6 +1058,15 @@ Scubaの音楽は、常に変化してきた。
 
 ---
 
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yefu5FBFitM?si=qeZq6wSa7OrVWhhw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
+
 ## 参考となる作品・活動記録
 
 - Scuba — A Mutual Antipathy (2008)
@@ -1070,8 +1079,6 @@ Scubaの音楽は、常に変化してきた。
 - SCB — Caibu (2018)
 - Scuba — Digital Underground (2023)
 - Scuba — D:U:2 (2024)
-
-**キーワード：** Paul Rose / Scuba / SCB / Hotflush Recordings / Dubstep / UK Garage / Bass Music / Berlin Techno / Berghain / SUB:STANCE / Joy Orbison / Mount Kimbie / DJ-Kicks / fabric
 
 ---
 
