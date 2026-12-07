@@ -468,3 +468,12 @@ I[視覚の曖昧化] --> D
 > 芸術は何を表すかではなく、どのように知覚されるかへと移行した
 
 ---
+
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/KcHf496R9BM?si=EoyYRYqJ4P7_YXWL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
