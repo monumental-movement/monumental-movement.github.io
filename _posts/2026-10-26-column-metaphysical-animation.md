@@ -654,3 +654,11 @@ Metaphysical Animationの記録は、音楽がどのように残り、どのよ�
 > 音楽史を豊かにするのは、すでに知られた名作を繰り返し語ることだけではない。残された録音を丁寧に調べ、分かることと分からないことの両方を記録し続けることでもある。
 
 ---
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Zc_VwsE1xQk?si=f1_aiKelaGEVIklx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---

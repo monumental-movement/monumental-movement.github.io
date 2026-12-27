@@ -1473,6 +1473,14 @@ P-MODEL、ソロ、旬、核P-MODEL、映像作品の音楽、インタラクテ
 
 ---
 
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/9PmRN2E94OI?si=8lGW9jaLE5AjgyAc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
+
 ## 参考作品・関連キーワード
 
 **主要アーティスト・プロジェクト**

@@ -467,5 +467,13 @@ E --> F[空間型リスニング文化]
 > Martin Dennyの音楽は、“遠い国への憧れ”だけでなく、“静かな時間への憧れ”まで表現していた。
 
 
+---
+
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4MPRxs502p8?si=CGJ_0bIKcxZiSVST" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ---

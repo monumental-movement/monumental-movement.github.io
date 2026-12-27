@@ -186,3 +186,12 @@ E --> F[デジタル時代の路上]
 > ストリート音楽は過去の遺産ではなく、現在進行形の文化である。
 
 ---
+
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RUw3amPudR8?si=XMdWDtejtXupZpO2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---

@@ -233,6 +233,14 @@ Nitin Sawhney が作品を通じて多文化社会を描き、Thievery Corporati
 
 ---
 
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rS5zf0-2gDI?si=a_qLHANXnhHhgcVd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
+
 ## ■ Electronic World Fusion：詳細年代史（拡張版 1960〜2020）
 
 Electronic World Fusion をより正確に捉えるために、電子音楽・録音技術・民族音楽流通・地域間コラボの流れを統合した **詳細クロノロジー** を提示する。

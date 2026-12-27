@@ -562,3 +562,11 @@ E --> F
 > K-Pop × Indie Electronicaの潮流は、デジタル時代の“新しい親密さ”を象徴している。
 
 ---
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gVRKdq2C-Rc?si=a0fmhUqLER-jHhXY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---

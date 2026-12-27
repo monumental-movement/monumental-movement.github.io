@@ -384,3 +384,12 @@ D --> E[現代電子音楽の更新]
 > Loraine Jamesは、壊れたビートの中に現代人の感情そのものを記録した音楽家だった。
 
 ---
+
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/AcxF8-P58Q8?si=_WUs0njCYhBGFipZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---

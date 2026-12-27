@@ -203,6 +203,14 @@ D --> G["日本のSound System文化\n(1990s〜)"]
 
 ---
 
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ikBMRniNjT4?si=vDObRx4c5AUeyjPs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
+
 ## 日本国内サウンドシステム勢力図
 
 <div class="mermaid">

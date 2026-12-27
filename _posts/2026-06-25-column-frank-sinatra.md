@@ -596,3 +596,11 @@ mindmap
 > フランク・シナトラは「20世紀最高の歌手」の一人であるだけでなく、アメリカという物語を歌い続けた歴史的人物だった。
 
 ---
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/yBHmNBtlO7w?si=CtyKPsTA1Xh6-SLT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---

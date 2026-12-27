@@ -209,6 +209,16 @@ Moog、Roland、Novation──機械が感情を持つようになり、
 
 ---
 
+
+### YouTube Podcast
+
+※このPodcastは英語ですが、自動字幕・翻訳で視聴できます
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/BadccgHhRdg?si=iLhxUF-_7Fp6bzHE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
+
+
 ## 参考ディスコグラフィー：低音で巡る世界と日本
 
 | アーティスト | 作品 | 年 | 備考 | リンク |
