@@ -805,47 +805,6 @@ GarridoとSchubertの研究が示しているのは、悲しい音楽の選択�
 | 2020   | SachsらがPleasurable Compassion Theoryを論じる    | 悲しい音楽における共感と思いやりの役割を検討              |
 | 2022   | 反芻傾向と悲しい音楽の感情的影響に関する研究が掲載                   | 記憶や感情伝染などが悲しみの増加に関係する可能性を検討         |
 
----
-
-## Diagram 1: Why Sad Music Can Feel Good
-
-<div class="mermaid">
-flowchart TD
-A["Listening to Sad Music"] --> B["Perceived Sadness"]
-A --> C["Aesthetic Experience"]
-A --> D["Memory Activation"]
-A --> E["Empathic Response"]
-B --> F["Emotional Reflection"]
-C --> G["Musical Pleasure"]
-D --> H["Nostalgia"]
-E --> I["Connection with Others"]
-F --> J["Possible Emotional Regulation"]
-G --> K["Overall Enjoyment"]
-H --> K
-I --> K
-J --> K
-</div>
-
-## Diagram 2: Two Different Paths of Sad Music Listening
-
-<div class="mermaid">
-flowchart TD
-A["Sad Music Listening"] --> B["Personal Emotional State"]
-B --> C["Reflection and Emotional Recognition"]
-B --> D["Rumination and Repetitive Thinking"]
-C --> E["Possible Consolation"]
-C --> F["Memory and Acceptance"]
-D --> G["Prolonged Negative Mood"]
-D --> H["Increased Sadness"]
-E --> I["Different Emotional Outcomes"]
-F --> I
-G --> I
-H --> I
-</div>
-
-## Diagram 3: The Multiple Layers of Musical Emotion
-
-<div class="mermaid"> flowchart TB     A["Music"] --> B["Biological Level"]     A --> C["Psychological Level"]     A --> D["Cultural and Social Level"]     B --> E["Reward and Anticipation"]     B --> F["Physiological Responses"]     C --> G["Memory and Nostalgia"]     C --> H["Empathy and Mood Regulation"]     D --> I["Shared Experiences"]     D --> J["Cultural Meaning"]     E --> K["Complex Emot</div>
 
 ---
 

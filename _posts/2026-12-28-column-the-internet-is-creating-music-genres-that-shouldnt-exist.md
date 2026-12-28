@@ -672,31 +672,6 @@ Hyperflipが示しているのは、まさにその変化である。
 - 2020年代前半：Dariacoreから派生する広い呼び方としてHyperflipが普及。
 - 2026年：Hyperflip／Dariacoreが日本を含む各地のオンライン音楽コミュニティやイベントで注目を集める。
 
-### Internet Music Timeline
-
-<div class="mermaid">
-timeline
-    title The Evolution of Internet Music
-    1990s : Digital audio sharing
-          : MP3 culture
-          : Early online music communities
-    2000s : Nightcore
-          : SoundCloud launches in 2008
-          : Blog House and Chillwave
-    2010–2014 : Vaporwave
-              : Future Funk
-              : PC Music founded in 2013
-    2015–2019 : SoundCloud Rap
-              : Hyperpop expands
-              : Digicore community begins to form
-    2020–2022 : Hyperpop community developments
-              : SoundCloud Digicore playlist
-              : Jane Remover's Dariacore
-              : Hyperflip emerges
-    2023–2026 : Hyperflip spreads
-              : Online scenes connect with physical events
-              : Genre boundaries become increasingly fluid
-</div>
 
 この年表から見えてくるのは、インターネット音楽の変化が、単純な技術の進歩だけでは説明できないということだ。
 
@@ -728,21 +703,6 @@ timeline
 
 新しい作品が登場するたびに、ジャンルの意味は再び変化していく。
 
-### The Formation Process
-
-<div class="mermaid">
-flowchart TD
-    A["An Artist Experiments"] --> B["A New Sound or Production Method"]
-    B --> C["Online Release and Sharing"]
-    C --> D["Community Discovery"]
-    D --> E["Remixes and Reinterpretations"]
-    E --> F["A Shared Musical Identity"]
-    F --> G["A Genre Name Emerges"]
-    G --> H["Media and Platform Recognition"]
-    H --> I["New Artists Join the Scene"]
-    I --> J["The Sound Evolves"]
-    J --> E
-</div>
 
 この循環の中では、ジャンルの定義は常に変化する。
 

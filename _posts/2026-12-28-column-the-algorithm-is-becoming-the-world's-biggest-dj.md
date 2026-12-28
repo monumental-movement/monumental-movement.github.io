@@ -1034,25 +1034,6 @@ flowchart TD
     H --> I["人間とアルゴリズムの共存"]
 </div>
 
-### 推薦システムが扱う三つの情報
-
-<div class="mermaid">
-flowchart TD
-    A["Music Recommendation"] --> B["Collaborative Filtering"]
-    A --> C["Content-Based Filtering"]
-    A --> D["Contextual Recommendation"]
-    B --> E["他のリスナーとの行動の類似性"]
-    C --> F["楽曲そのものの特徴"]
-    D --> G["聴取環境や状況"]
-    E --> H["推薦候補の生成"]
-    F --> H
-    G --> H
-    H --> I["リスナーへの音楽推薦"]
-    I --> J["再生・保存・スキップ"]
-    J --> K["次の推薦に反映"]
-    K --> A
-</div>
-
 ---
 
 ## Conclusion: The Future of Music Discovery
