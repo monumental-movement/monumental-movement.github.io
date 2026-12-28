@@ -5,7 +5,7 @@ author: mmr
 categories: [ Column ]
 tags: [ Originality, Music History, Sampling ]
 image: ../assets/images/column-are-we-running-out-of-original-music.webp
-date: 2026-12-28 00:00:07 +0900
+date: 2026-12-28 00:00:08 +0900
 ---
 
 

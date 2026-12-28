@@ -5,7 +5,7 @@ author: mmr
 categories: [ Column ]
 tags: [ Hyperflip, Dariacore, Hyperpop ]
 image: ../assets/images/column-the-internet-is-creating-music-genres-that-shouldnt-exist.webp
-date: 2026-12-28 00:00:05 +0900
+date: 2026-12-28 00:00:06 +0900
 ---
 
 

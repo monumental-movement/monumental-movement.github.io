@@ -5,7 +5,7 @@ author: mmr
 categories: [ Column ]
 tags: [ Neuroscience, Human Emotion, Psychology ]
 image: ../assets/images/column-why-are-we-addicted-to-music-that-makes-us-feel-worse.webp
-date: 2026-12-28 00:00:08 +0900
+date: 2026-12-28 00:00:09 +0900
 ---
 
 

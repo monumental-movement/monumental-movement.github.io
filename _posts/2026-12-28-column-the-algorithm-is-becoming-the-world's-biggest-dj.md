@@ -5,7 +5,7 @@ author: mmr
 categories: [ Column ]
 tags: [ Algorithmic Culture, Streaming, Artificial Intelligence ]
 image: ../assets/images/column-the-algorithm-is-becoming-the-world's-biggest-dj.webp
-date: 2026-12-28 00:00:06 +0900
+date: 2026-12-28 00:00:07 +0900
 ---
 
 

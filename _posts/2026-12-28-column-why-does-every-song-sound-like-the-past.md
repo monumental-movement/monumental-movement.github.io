@@ -5,7 +5,7 @@ author: mmr
 categories: [ Column ]
 tags: [ Sampling, Nostalgia, Music Production ]
 image: ../assets/images/column-why-does-every-song-sound-like-the-past.webp
-date: 2026-12-28 00:00:04 +0900
+date: 2026-12-28 00:00:05 +0900
 ---
 
 
